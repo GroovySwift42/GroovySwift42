@@ -1,16 +1,19 @@
-## Hi there 👋
+# Good evening, I'm GroovySwift42
 
-<!--
-**GroovySwift42/GroovySwift42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer · Getting better at Haskell
 
-Here are some ideas to get you started:
+> Full-stack engineer | C# | pixel art & 3D printing 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a programmer. Curious developer, occasional writer. Based in Brasilia Brazil.
+
+**What are you working on right now?**
+Building my dotfiles; Exploring developer tooling; Learning R and Ruby.
+
+**What are you interested in?**
+Mostly open source, web performance and CSS.
+
+**What do you work with?**
+JavaScript, C & Linux, C++, Swift & iOS, Bash, Dart, OCaml.
+
+_That's all for now — have a great day._
